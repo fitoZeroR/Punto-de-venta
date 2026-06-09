@@ -1,0 +1,6 @@
+{
+  "name": "Ventas",
+  "description": "Control de ventas, inventario y estadísticas de forma rápida y sencilla.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
